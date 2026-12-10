@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="banner.png" alt="DJ, Dhan Jan C. Francisco, information security student in the Philippines, open to internships. A dark panel lists four areas of practice: software, cybersecurity, graphic design, and UI/UX." width="100%">
+  <img src="banner-new.png" alt="DJ, Dhan Jan C. Francisco, information security student in the Philippines, open to internships. A dark panel lists four areas of practice: software, cybersecurity, graphic design, and UI/UX." width="100%">
 </p>
 
 <p align="center">
